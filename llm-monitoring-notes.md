@@ -583,50 +583,6 @@ Langfuse Cloud is free up to a quota. Self-hosting = your infra cost (small for 
 | **Postgres** | A standard relational database. |
 | **Sampling** | Logging only a fraction of requests to save cost. |
 
----
-
-# Video Script Outline
-
-Use this as a guide when filming.
-
-### 1. Hook (15s)
-> "Your LLM app works in demos but fails in production. Here's why — and how to fix it with Langfuse."
-
-### 2. The Problem (30s)
-- LLMs are non-deterministic
-- Costs spiral (token usage hidden)
-- Hallucinations look like normal responses
-- Traditional APM (Datadog) doesn't capture prompts/tokens
-
-### 3. What to Monitor (45s)
-- **Traces** — full request flow
-- **Cost & tokens** — per request, user, feature
-- **Latency** — per model and step
-- **Quality** — evals, user feedback, hallucination scores
-- **Prompts** — versioning, A/B tests
-
-### 4. System Design with Langfuse (90s)
-Show the architecture diagram from Phase 5. Explain:
-- SDK sends traces async (zero latency)
-- Server stores in Postgres (metadata) + ClickHouse (analytics)
-- Dashboard reads from ClickHouse
-
-### 5. Live Demo (60s)
-- Show `from langfuse.openai import openai` (one-line change)
-- Make a call
-- Open dashboard → trace appears with prompt, tokens, cost
-- Show nested spans (RAG retrieval → LLM call)
-
-### 6. Why Langfuse (30s)
-- Open source, self-hostable
-- Framework-agnostic
-- Built-in evals + prompt management
-
-### 7. CTA (10s)
-> "Follow for more LLM infra content. Code + this guide in the repo link below."
-
----
-
 # All Resources (Single List)
 
 ### Foundations
