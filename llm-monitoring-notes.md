@@ -12,8 +12,7 @@
 3. [Phase 3 — LLM-Specific Concerns](#phase-3--llm-specific-concerns)
 4. [Phase 4 — Langfuse Hands-On (Main Phase)](#phase-4--langfuse-hands-on-main-phase)
 5. [Phase 5 — System Design](#phase-5--system-design)
-6. [Glossary (Jargon Explained Simply)](#glossary-jargon-explained-simply)
-7. [Video Script Outline](#video-script-outline)
+6. [Glossary (Jargon Explained Simply)](#glossary-jargon-explained-simply)e)
 
 ---
 
